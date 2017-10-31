@@ -1,6 +1,6 @@
 Welcome to the cats-as-data wiki!
 
-This repository contains sample files for a modified \ version of Software Carpentry introduction to Git. [http://ucsdlib.github.io/git-novice](http://ucsdlib.github.io/git-novice/)
+This repository contains sample files for a modified version of Software Carpentry Introduction to Git. [http://ucsdlib.github.io/git-novice](http://ucsdlib.github.io/git-novice/)
 
 Image credits:
 * The black cat, March 1896 (http://ark.digitalcommonwealth.org/ark:/50959/w0892s818). Courtesy Boston Public Library via Digital Commonwealth.
